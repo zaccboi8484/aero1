@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-29T17:01:12.377047+00:00",
+  "checked_at_utc": "2026-11-30T21:32:10.875704+00:00",
   "source_layer": "https://arcgis.metc.state.mn.us/server/rest/services/EnterpriseLibrary/DTATResidentialPermits/FeatureServer/0",
   "source_method": "exact normalized address match after scoped authorized ArcGIS query",
   "scope": "Regional residential-permit dataset, not a comprehensive Eagan permit history; NOT a reroof registry",
@@ -10,7 +10,7 @@
   "matched_properties": 0,
   "total_properties": 60,
   "errors": [
-    "{'code': 500, 'message': 'Service EnterpriseLibrary/DTATResidentialPermits/MapServer not started ', 'details': []}"
+    "{'code': 404, 'message': 'Service not found', 'details': []}"
   ],
   "matches": [],
   "properties": [

@@ -1,1025 +1,1025 @@
 {
-  "generated_at_utc": "2026-11-29T17:01:26.361103+00:00",
+  "generated_at_utc": "2026-11-30T21:32:25.505267+00:00",
   "audit": [
     {
       "parcel_objectid": "44001",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "SOURCE_ERROR",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "6b7fed44cb23d40e85e15c0cf346946fe27884ee054546ca6c6fb7b46ec63c3c"
+      "sha256": "43f764e48f406538f8cdbcfdc54c99542e12ca353ea751134448f3cb81c0550f"
     },
     {
       "parcel_objectid": "44002",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "SOURCE_ERROR",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "06478ccbf23c8befbf829535d8755c105b7bd084fe69b79871bff8ae0d5a29bf"
+      "sha256": "153d6ea5ca3632eff6e45bc9703f8178c65e7bc3948896a461d6bfbef246b2c2"
     },
     {
       "parcel_objectid": "44003",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "SOURCE_ERROR",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "0ad744762fb5988b3f8ed5a932f34472d6fbe4bb8370ddad54ce03ca1df9025c"
+      "sha256": "16779e165c2597f7be57af479b01d37998c326eef74b4a6c83173b97f0c21f91"
     },
     {
       "parcel_objectid": "44004",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "4d5be10d6831a4bce577709bdc7e442df29227efb32d188efcceaafed1f788e2"
+      "sha256": "7f7dba53ebc169ca56d07c1b0d7dfc97adfbd88a7a89f8cf060f056839a75812"
     },
     {
       "parcel_objectid": "44005",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "b2e811f9656b2bb379064d31a608e56f93a6e081c1de9d063ba470f943a9ce34"
+      "sha256": "89ca714c830246b6da3cf0b5c5954d6941ae848e00242ab2830c69a70e63bfb8"
     },
     {
       "parcel_objectid": "44006",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "2cd428058a9ad1a7d7f7af88a441ae142ccab6e7bec7102f0e4127678eb30eb1"
+      "sha256": "f1f5752e6b7d9ea47fe9d918ca8ea9b0e3b98568f47d73d1a7611b36f0a71238"
     },
     {
       "parcel_objectid": "44007",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "6d9ca80aae23a7e1b40b9572df480ed2a2e652f32f043b2a624dbca09665e440"
+      "sha256": "08e4d91a641a4ea6cd6e86f6ecedcc59fb971ac45d1c33fdb480309584651149"
     },
     {
       "parcel_objectid": "44008",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "3dd6ad1323d6bc864712cf44bb8b6c9e87b193f4663bf8a56b44f306ea04e519"
+      "sha256": "aee5c0df77c77c1384ecc96e7b0d98b8466f4e29468ceb62232fe0043c7c6c4e"
     },
     {
       "parcel_objectid": "44009",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "4168e68d6cce3ad3a20fa4d9bbf1990a4fe3541d1dfc3f5bef00474fd2a198c3"
+      "sha256": "42b72dc6fd8586fb441eefc4a0cc7ba32479d5b853f75ca87b99d30c615cb95b"
     },
     {
       "parcel_objectid": "44010",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "1404f193b014b879c46a76722313a4b01e8ae6aa7cf56fd3ace706cfe5d4602f"
+      "sha256": "165664653350c3f04d9923363a7936568eb74599e8355a269f19e2e22a661b31"
     },
     {
       "parcel_objectid": "44011",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "14281f403b404fe515ca2d33fae483fac8451763adb081f39381bacab78e080f"
+      "sha256": "49dbcdb617cb3b445b9abae7d194d99614da0d0d64f145712ba4cbe28fbb6f83"
     },
     {
       "parcel_objectid": "44012",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "ce9ba67df276450135c64e9ef02a5906672f43cb41edd521603f0eadc94d5be6"
+      "sha256": "3141ea9f94af7413860e13ab756d27bfde09d189b3a029a286bd5443250c99c7"
     },
     {
       "parcel_objectid": "44013",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "a6921c6df573f0b09b4553ed32199fb5547ecf4cd4ad148f73108d5517441ad0"
+      "sha256": "3649beb63f14ab74550317d4cdd8530b2bd2f2deea9504f63250bda2ad538f8e"
     },
     {
       "parcel_objectid": "44014",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "cd57192ce5ef3641a763874a85451b82c33f4f88fd0ef06772dc8badd5f9b503"
+      "sha256": "417f54185589deace50b342e42d8c1888e617ffce08d6ae7845e4d02fd897a6f"
     },
     {
       "parcel_objectid": "44015",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "be83320975e8b5baa48942ab8db8c5b15f1c9cd74b9e896ff1e1469b8f7f12d4"
+      "sha256": "1a4709e2db6ad2202ed805e910385ece40292475980153d0fc591180ad87c62e"
     },
     {
       "parcel_objectid": "44016",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "4fc502870c51dd0e2a18a03b1881e750530268f6b4df04e7f86d8b6a7789470c"
+      "sha256": "d61393e420a9518b65a9b198f77ca9788b455f101877caefee51dd93e9ddc96f"
     },
     {
       "parcel_objectid": "44017",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "31a9942201f55f3485a0f886bfbc7146af980552be16b17f0417f880bf5c6d25"
+      "sha256": "45995751c06ce22d5570ee6dbd9a06f85c2e9932ed38e2a1854b64892fae440a"
     },
     {
       "parcel_objectid": "44018",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "95ddccfcafb21a7d1e7eceb7571771add39d6daeac5381e2402f819bb4ccf17e"
+      "sha256": "c053c600b1a9ff8808a452c25131605d0ee919f8499749c26205d188f4cb3660"
     },
     {
       "parcel_objectid": "44019",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "bb136bc2d9a86d124ae31491de9d348f058296d02a8f21fd5ad8be89b9fb5642"
+      "sha256": "6841858c32efb0ca6abe553cab10c3727c16a8ad7a492e11ba99b2ed6857d86f"
     },
     {
       "parcel_objectid": "44020",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "33c808d7ecca5964e848db22940989488765846a5e56a4e2fd41fcc93d91ab8a"
+      "sha256": "926ef15b1117320133f6be0056d0c54dd585f92935af7755fc8f89e1a5179ea9"
     },
     {
       "parcel_objectid": "44021",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "def5dc141b4cf0c633b2239a7b2ce756f07858c476658378899c21fabb84a977"
+      "sha256": "32d79afad1df8d83c76ddfaf2d93cfb62e93ba8d36fde5567e2dc975ebb6427f"
     },
     {
       "parcel_objectid": "44022",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "cbe81c089ca29e85b618fbdb28a2f46aaeba409733a109b47939b25511378a49"
+      "sha256": "4d6791b03369234b6c18583c8ba40a45f6f713fd8efef27ab6076dc226e9645f"
     },
     {
       "parcel_objectid": "44023",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "bab93df9d68eded31e128d46f32de3d8b8c7ce4c5d947587d0a1642fadb1fd55"
+      "sha256": "71916c094ca82024c7cc150baab0cdabb5348eb943a0af7409c45de54fcf392c"
     },
     {
       "parcel_objectid": "44024",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "0eaa886aa45e480d8bc0d6f3fdf0264c87b8970cfc975d856a736aadc7261aad"
+      "sha256": "fc8157d125a609ad2a8bbfe67aa1af1ea9bf8a6894cdc15dd08483fba6b835f9"
     },
     {
       "parcel_objectid": "44025",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "fd7df3522195307dc89c812066c8e2456c97298c46a64d32ac3d21ae10c2dfbf"
+      "sha256": "df97eb9046a7b95f5f85b38bab641aac1be9494126c7c867fe54a293aeff8107"
     },
     {
       "parcel_objectid": "44026",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "b052a64b251af24ff174f7e48684e8bb3413775bd5071617aa5f083364f9c0ca"
+      "sha256": "1f30a0d8381ad8ecdbc17664c545549317488f6a973192181bb89be8db15f28d"
     },
     {
       "parcel_objectid": "44027",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "61e44d0f32c53c949daf593daf5bbff40da573bd217033823f9518d0cf4d0fc8"
+      "sha256": "a6f9d44ebfe31168164929ce2d3d592544a4f860b4347655e0532d88878a2e70"
     },
     {
       "parcel_objectid": "44028",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "2777b8762e61685a61f6d69b6e8f81e1fddd3ef82315ea1a16380eb32bb5104a"
+      "sha256": "8c5ec9a69fcefa4da0c8c23c615ebe814b493dbde5b8ee122bb0bb7c3a21659d"
     },
     {
       "parcel_objectid": "44029",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "c61f88ef4b98162d98cd53bd2de687a331417bab00491df7daba512d3e11dccc"
+      "sha256": "111af8a1ea09c84c3785632b10948d067cda3f25cf580409bba582baed15248e"
     },
     {
       "parcel_objectid": "44030",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "b4ade7fe6966ca3815a94708636020fb4e60e2bcf132cdd51f12277445f43822"
+      "sha256": "1ff6c45e289e2343e3993482333238f3d015bf6a7366a83a25ab8b25a8a274c0"
     },
     {
       "parcel_objectid": "44031",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "4c4ff3e65734b093eb2ec6b6d86df699dd6b20d9dca2918442a05d07f42ee046"
+      "sha256": "9ea2a22afc7ae52486482c2c76cea4f5a88c5e152f709d048bad98906bab9928"
     },
     {
       "parcel_objectid": "44032",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "f9a8ad86690573034a2cb8cc081647974d6f52976ccffd5f0f30eb78ae7b7be7"
+      "sha256": "c0e26eeb81e30a374636d1f36ffee4ec9fd4f958b00a8f5b7d8888937e053a62"
     },
     {
       "parcel_objectid": "44033",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "bb553ab657b8202095f8ed9d252ed47b56b23878dac1bcd42a81b5921a32947c"
+      "sha256": "bd1c379a36846b697bce41a1c9ff03380305dbbab32561e6f154241fc24359f5"
     },
     {
       "parcel_objectid": "44034",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "34607b95911f68991d091f97deedf305c6f9935bff83de811442541f697b6481"
+      "sha256": "c7765189588f03aaa38c8c1c0619c640bf205b78fa022a4e237f145acc03f8a7"
     },
     {
       "parcel_objectid": "44035",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "f483edcb3e7a05e350a76c4d31dc8bc37eed646d9e6453ebbb888f3019ac9694"
+      "sha256": "3e4b080d30d79d618093b940df000b36cf4b13685cd68367e2ab440cc134c4d3"
     },
     {
       "parcel_objectid": "44036",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "c0306f66175ea9de078c0cea5edc2211eeb24f5e95d26e4a360bd5a4b306a66c"
+      "sha256": "8715c9e74175dc4e1ecf814eccc31c92320ead3a0d5159a965d5c47cd8bb2472"
     },
     {
       "parcel_objectid": "44037",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "23e678962204b777bdc7193931a30b559b840c8f44e8247c13e88d7e6f4d326d"
+      "sha256": "4d5d192787c421df30e9a8b37338a0003f33eeb83a358d93f337467ab69e3a66"
     },
     {
       "parcel_objectid": "44038",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "6ad9205c0b77726c249c00e7809f174eda6164a33c53aed50b15380ecd306f48"
+      "sha256": "8059fefc87bfcdd01d16072f311c938fc1738a52f714a92b481d467395d0a6d7"
     },
     {
       "parcel_objectid": "44039",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "9b9164f0366e95da599f904e5ed5117894577ccef5f3ff46c6094fc5e1eb7d30"
+      "sha256": "d5147ec5a43427cf1d38c88ed4ab83ba6a9e193108e4d0be875bb8dab151016c"
     },
     {
       "parcel_objectid": "44040",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "1a630763e2f92eb9a8f7674613a0509ac5bba876f8a9612890c89841e3047f96"
+      "sha256": "c3c4e071a767db61e65f23d819cab1b2a0fde8967892bbc8a2a53c8bbc3e6b06"
     },
     {
       "parcel_objectid": "44041",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "ca4c6ea2d70b7af77241e3a5731b62f5d5cb4fbb62dae7d3f9971785041167d7"
+      "sha256": "69790e3a24e63eaa518c0841aa76c0d617610f3ee32e29289ca2ecadb5bc069b"
     },
     {
       "parcel_objectid": "44042",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "bbb070a87c901f149d1b220941cc2d8d42d19644fb852016c21551ace9b62b88"
+      "sha256": "9362928e55bd6627079786e6a87233d5b03c06deb6bd4428402c0c5974f08e91"
     },
     {
       "parcel_objectid": "44043",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "83b088c5fd223523bf1930ca24fe26d4aa5a35172ef0b4835187ad9d008715d7"
+      "sha256": "385fabdf28e1833bb31c34ae88a5e9b6f7780e83e87e9e5376ca633f214c40dc"
     },
     {
       "parcel_objectid": "44044",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "34244d97ae4effb0d6518b7ee7bc2f94739b43c2bc141bf46ab119b19d3bfa8c"
+      "sha256": "b7cc7faf2cffe652116bf219ad3f2e9d81d0a6352ab2e78377573693731ae472"
     },
     {
       "parcel_objectid": "44045",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "270aef9f168db7a3d12a9a3ce369182041acd26a8530a1897b7156edde2940b0"
+      "sha256": "92ce25ea3ab3618723d8b27b29eb6226aaada154dbc57b27bfdd8c15f9dabfad"
     },
     {
       "parcel_objectid": "44046",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "d78a10b0bd95169e052b31264339c132a898bcaaa1cfc3732e5b26f4bed7386a"
+      "sha256": "bd2aa17026b4dcdb44ef0a1c31dbbc68ab965d7827de576890cc3702f54a045a"
     },
     {
       "parcel_objectid": "44047",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "ef49a9af6e532e7034716517f72928e40dfb5e599dc1e47dccedd7d0cfe286c4"
+      "sha256": "ffe5e5d31aab3980df498cd40f841383c03805ba8dd3edcadc566c12b6e60832"
     },
     {
       "parcel_objectid": "44048",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "77677011669374734dbfdecd04d55971f1b4768a92506e1b87394bafcda83d74"
+      "sha256": "addd8cdd709af3df23d7aec8db3b710beb77e222131886ae67f0b1219928c0e2"
     },
     {
       "parcel_objectid": "44049",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "31e50bf318f4ca83440419b6ebc30905803ac1fd671f34d8eda9907b334d86a9"
+      "sha256": "1ce10e42fe694f99abb4889ae3ce16c0f2b50bc0a28e10e6f0c8f927389232a5"
     },
     {
       "parcel_objectid": "44050",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "611a51b626cc23b9aa62a3949c2029fce2832f7bea332792b42c296ff0ac7021"
+      "sha256": "bf7d4936d5f56057b3083f9dcb345c1a6ec34aca70c95964e4e2cc8c774506f3"
     },
     {
       "parcel_objectid": "44051",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "40d9efbb33dfac2508cc61434ed2c3af62dd12aecb3dc3a0ed8a2bfd602a4d92"
+      "sha256": "5cbdc4550827dbea5a29d668e2cb1ba8731efaa8e9aef1832a7010273212b662"
     },
     {
       "parcel_objectid": "44052",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "41f23d480761f569bb526b3ace20eb40cf2cb7a3caeb17c2f603c65afbf63fd1"
+      "sha256": "09b1d6c6de0b558580c9e77d7d74c5cffecec1f8be4fe095e936fee9808740ac"
     },
     {
       "parcel_objectid": "44053",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "bb0acf6c0fd83f2c0f62a5863497ba53038ee1cb3c13871bb5d4a4a259d44cf4"
+      "sha256": "d159437a5aaea381419fbcadcdbe426e55a56bd60e7a0de38b70f47e0030611a"
     },
     {
       "parcel_objectid": "44054",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "6c8e4172e85ae49a849843b8a55c931057e8d655770a6277cbecb59d576a3e7a"
+      "sha256": "d418a85a09ab457ed198a2a443314baf9d5ee086df8d23e28b3badf19dd635d9"
     },
     {
       "parcel_objectid": "44055",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "365b93f1c7b6f9bc71e96de60c04530102b1ae6c5dcf43a831e59bcb594e961f"
+      "sha256": "943b33f477d3f2679d552ad42c5ed089bbc3326245c1790852b886eff194fb11"
     },
     {
       "parcel_objectid": "44056",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "CITY_PIN_ADDRESS_SOURCE_MATCHED_PENDING_REVIEW",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "SOURCE_RECORDED_PENDING_REVIEW",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "2543f5b15254c53140aac4cc8492c8e95e582652229d9606e1fb556166f28b85"
+      "sha256": "cec7962e47f21806a07b90858adc2168fccad14ff4fcdf36b9abfc410daa9ca2"
     },
     {
       "parcel_objectid": "44057",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "NOT_MATCHED",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "NOT_RETRIEVED",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "9c7180ecde78c882c56ca574ea26a8b5b33a710e53dfbe731fe5f800b64fd451"
+      "sha256": "5bc7ae93ddf67c57adbbe986cd6379d1cb9c9076ef6fda20f13e62b19371ad7a"
     },
     {
       "parcel_objectid": "44058",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "NOT_MATCHED",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "NOT_RETRIEVED",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "9555bf1c43aa6f2f7fafa52f6dd1f87d8b7791c161655d5c3fed901f022bed2e"
+      "sha256": "7cf7bfdfa755db99d6eb86cf79b839584a87d93394bc6909e3f51f3564b76a99"
     },
     {
       "parcel_objectid": "44059",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "NOT_MATCHED",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "NOT_RETRIEVED",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "c0e299e2b2e29865b22504d2b78ec876770311b0096bf8b5413ac60297f26c5a"
+      "sha256": "de0b3a52d18815a9c698d69d82c0f046746a56a45eb0f3f1b657b6f78b27796e"
     },
     {
       "parcel_objectid": "44060",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "SUBDIVISION_NOT_CONFIRMED",
       "valuation": "NOT_MATCHED",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "DEFERRED_SOURCE_CIRCUIT_OPEN",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "NOT_RETRIEVED",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "3214f914d3490ff25f119fb2b78aac0b2096e40a7341aaad6f3bdcc7f28c54cb"
+      "sha256": "47f4b7430740a16f614f83925bb3a7cd702103d5e8988f54d23e75a1d3fe57e8"
     }
   ]
 }

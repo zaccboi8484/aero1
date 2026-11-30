@@ -1,23 +1,22 @@
 {
-  "run_at_utc": "2026-11-29T17:01:10.076336+00:00",
+  "run_at_utc": "2026-11-30T21:32:10.291562+00:00",
   "checks": [
     {
-      "timestamp_utc": "2026-11-29T17:01:10.076336+00:00",
+      "timestamp_utc": "2026-11-30T21:32:10.291562+00:00",
       "stage": "valuation",
-      "state": "SOURCE_RETURNED",
+      "state": "SOURCE_ERROR",
       "source": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/19/query",
-      "detail": "",
-      "count": 56,
-      "digest_sha256": "ba901683d5dddcd325642cc5134b36ec1aad223cab7a90313a7d1e282614bfb6"
+      "detail": "HTTP Error 500: Internal Server Error",
+      "digest_sha256": "0c8050f327c5a3f5f35dbf4fd279b3147da82abdb883e926963aee2394acaf72"
     },
     {
-      "timestamp_utc": "2026-11-29T17:01:10.076336+00:00",
+      "timestamp_utc": "2026-11-30T21:32:10.291562+00:00",
       "stage": "noaa_active_alerts",
       "state": "SOURCE_RETURNED",
       "source": "https://api.weather.gov/alerts/active?point=44.819,-93.167",
       "detail": "",
       "count": 0,
-      "digest_sha256": "325b3789b2b9ab0d6a4de7a41f4084394f49fd7c4a79f8023449329d1f7637c2"
+      "digest_sha256": "f108cf49819b96d52a009fa878e6c4dddcd444a6fa0ffef22feb6cadfec6d788"
     }
   ],
   "no_assumed_success": true
