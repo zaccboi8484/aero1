@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-11-30T09:02:03.463380+00:00",
+  "generated_at_utc": "2026-12-01T03:12:51.871752+00:00",
   "engine": "GateKeeper Source Pulse v1",
   "source_count": 10,
   "current_sources": 7,
-  "healthy_sources": 7,
+  "healthy_sources": 6,
   "sources": [
     {
       "source": "parcels",
       "file": "collection_manifest.json",
       "status": "CURRENT",
-      "age_hours": 16.03,
+      "age_hours": 5.69,
       "max_age_hours": 36,
       "evidence_count": 60,
       "errors": [],
@@ -19,17 +19,17 @@
       "source": "gis_geometry",
       "file": "subdivision_geometry_checks.json",
       "status": "CURRENT",
-      "age_hours": 16.02,
+      "age_hours": 5.68,
       "max_age_hours": 72,
-      "evidence_count": 60,
+      "evidence_count": 0,
       "errors": [],
-      "operationally_healthy": true
+      "operationally_healthy": false
     },
     {
       "source": "mn_addresses",
       "file": "mn_address_validation.json",
       "status": "CURRENT",
-      "age_hours": 16.8,
+      "age_hours": 7.0,
       "max_age_hours": 72,
       "evidence_count": 56,
       "errors": [],
@@ -39,7 +39,7 @@
       "source": "mngeo_aerial",
       "file": "mngeo_aerial_evidence.json",
       "status": "CURRENT",
-      "age_hours": 16.8,
+      "age_hours": 6.99,
       "max_age_hours": 72,
       "evidence_count": 60,
       "errors": [],
@@ -49,7 +49,7 @@
       "source": "property_values",
       "file": "live_property_enrichment.json",
       "status": "CURRENT",
-      "age_hours": 16.01,
+      "age_hours": 5.68,
       "max_age_hours": 36,
       "evidence_count": 56,
       "errors": [],
@@ -59,11 +59,11 @@
       "source": "regional_permits",
       "file": "regional_residential_permit_matches.json",
       "status": "SOURCE_ISSUE",
-      "age_hours": 16.01,
+      "age_hours": 5.68,
       "max_age_hours": 72,
       "evidence_count": 0,
       "errors": [
-        "{'code': 500, 'message': 'Service EnterpriseLibrary/DTATResidentialPermits/MapServer not started ', 'details': []}"
+        "{'code': 404, 'message': 'Service not found', 'details': []}"
       ],
       "operationally_healthy": false
     },
@@ -71,7 +71,7 @@
       "source": "municipal_exports",
       "file": "municipal_permit_export_audit.json",
       "status": "STALE",
-      "age_hours": 1053.9,
+      "age_hours": 1072.08,
       "max_age_hours": 168,
       "evidence_count": 25,
       "errors": [],
@@ -95,7 +95,7 @@
       "source": "categories",
       "file": "property_category_intelligence.json",
       "status": "CURRENT",
-      "age_hours": 16.01,
+      "age_hours": 5.67,
       "max_age_hours": 72,
       "evidence_count": 60,
       "errors": [],
@@ -105,15 +105,29 @@
       "source": "integrity",
       "file": "pipeline_integrity.json",
       "status": "CURRENT",
-      "age_hours": 16.01,
+      "age_hours": 5.67,
       "max_age_hours": 36,
       "evidence_count": 60,
       "errors": [],
       "operationally_healthy": true
     }
   ],
-  "upgrade_count": 3,
+  "upgrade_count": 4,
   "upgrades_for_human_review": [
+    {
+      "decision_id": "UPG-bd65b396fd65",
+      "source": "gis_geometry",
+      "priority": "HIGH",
+      "proposed_action": "Review official Eagan parcel-center subdivision intersections",
+      "reason": "CURRENT; current source-backed count=0",
+      "status": "NEEDS_HUMAN_REVIEW",
+      "approved": false,
+      "requires": [
+        "source rights",
+        "automated tests",
+        "human sign-off"
+      ]
+    },
     {
       "decision_id": "UPG-92b7280e724c",
       "source": "regional_permits",
