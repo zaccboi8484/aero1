@@ -1,9 +1,8 @@
 {
-  "generated_at_utc": "2026-11-30T21:32:03.499892+00:00",
+  "generated_at_utc": "2026-12-02T05:56:15.921199+00:00",
   "source": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
   "counts": {
-    "DEFERRED_SOURCE_CIRCUIT_OPEN": 57,
-    "SOURCE_ERROR": 3
+    "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT": 60
   },
   "total": 60,
   "records": [
@@ -11,661 +10,961 @@
       "parcel_objectid": "44001",
       "county_pin": "104200101010",
       "address": "1402 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "SOURCE_ERROR",
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
       "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1676527%2C+%22y%22%3A+44.8169728%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
-      "error": "HTTP Error 500: Internal Server Error",
-      "sha256": "ae5d7715446156afd9e4926ba1d3402e8d5724628b539986895fb76fd1c83abe"
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "48900d8217820163ef6024a21f5b301cffb2c23a7519f8ad54d55618dd31907c"
     },
     {
       "parcel_objectid": "44002",
       "county_pin": "104200101020",
       "address": "1410 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "SOURCE_ERROR",
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
       "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1676416%2C+%22y%22%3A+44.8166813%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
-      "error": "HTTP Error 500: Internal Server Error",
-      "sha256": "2eaa4c766f017b805bde41848ef466b237a273e3cd58ea5762fdbb4938f0bc84"
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "8386f370b6e0cee2ce89f34370ddf180da6664a3671ffc49d9230535129f65b6"
     },
     {
       "parcel_objectid": "44003",
       "county_pin": "104200101030",
       "address": "1414 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "SOURCE_ERROR",
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
       "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1676443%2C+%22y%22%3A+44.8163861%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
-      "error": "HTTP Error 500: Internal Server Error",
-      "sha256": "afd4587d74da433a3d0388a9fb90090dcfb759e003fb8cb84a180501e2ed4c13"
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "994dfcdb04722f8ab29cad56e13bc365221ab9b7eb5bc6341d001ea2b167ad40"
     },
     {
       "parcel_objectid": "44004",
       "county_pin": "104200101040",
       "address": "1418 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "b507e940ef774c54239b69309a6374c1152e956af63e22f86f7d45ec2a77a0c4"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1677568%2C+%22y%22%3A+44.8161096%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "cc7b46d8ae3803b3f6f9e93f7002afe1ba13d98c19a18becf5180f68137db893"
     },
     {
       "parcel_objectid": "44005",
       "county_pin": "104200101050",
       "address": "1401 Rocky Lane, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "628abb4b38c2216680cbabe3f3ab21b004d2d1ee330d2e91d9b5a2f812d39e57"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1677388%2C+%22y%22%3A+44.8156607%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "77d57313c8f8e20a6a8f78205203b36157e34efed92e728019744efa1638c8d2"
     },
     {
       "parcel_objectid": "44006",
       "county_pin": "104200101060",
       "address": "1405 Rocky Lane, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "8430c0f27b9b9f0d65265dcb1b629c3195dfb65af74f1286207e41327fcfebf3"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1680487%2C+%22y%22%3A+44.8154539%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "dea2074a02c544b40a5d480ea863992ee4968c0005a79ff2af5eab868ff462cd"
     },
     {
       "parcel_objectid": "44007",
       "county_pin": "104200101070",
       "address": "1422 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "a007b5f190b02e6e73c224c61f690b717672484f872d4bbc605da6604bc58747"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1681065%2C+%22y%22%3A+44.8159582%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "39887336f4d94ffb36a659b796addb922e169549c0380b309cfe1478e60cd04f"
     },
     {
       "parcel_objectid": "44008",
       "county_pin": "104200101080",
       "address": "1426 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "1d02f64aa7c9ee9b1c9e35c1c87508ce7db4c243f27542373da3db0730b2237c"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1684044%2C+%22y%22%3A+44.8157635%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "580c6d45289904af78713704070ac794cfa1ccc1ac3d505e365ff8ee79fb6884"
     },
     {
       "parcel_objectid": "44009",
       "county_pin": "104200101090",
       "address": "1430 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "4ed618468f3152f25d2b32c5d81fe740c1e75b44844c1fe1a7622e2b7c696659"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1686268%2C+%22y%22%3A+44.8156644%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "676e3e6c3776c55271471e70fded42cbec981322df32fd17c991f63f26188a28"
     },
     {
       "parcel_objectid": "44010",
       "county_pin": "104200101100",
       "address": "1434 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "439e54c49f3c689fe59edadfa4416964975ed87fc5a3d9f3c88c1d40e01f7024"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1692828%2C+%22y%22%3A+44.8156569%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "0baf50f8a0a7604b1277bb30d226b96f272a141b31772d7fb0c311e9e5f8b281"
     },
     {
       "parcel_objectid": "44011",
       "county_pin": "104200101110",
       "address": "1438 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "3e98f1826345880a47a8296b0ba0925993e176941ee8d19f6821df6ada6e99d2"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1697059%2C+%22y%22%3A+44.8157327%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "354770fd50db7496ba1a63995fbc0ec0199513163e6418caeed9a6cb2667cb1c"
     },
     {
       "parcel_objectid": "44012",
       "county_pin": "104200101120",
       "address": "1444 Kings Wood Lane, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "77b36d13f1d689221cb6ea148dffa759a0413b3fbc4f591968791e1970b7c238"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1697099%2C+%22y%22%3A+44.8160763%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "b9d57b6be3ecce251dda68d02ed537d2d79fb28eddd8892dc038c9c832852050"
     },
     {
       "parcel_objectid": "44013",
       "county_pin": "104200101130",
       "address": "1448 Kings Wood Lane, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "7e35a518de1f5a031e35898873caff830858350323d0f50b3de0fcc38452b4fc"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1701829%2C+%22y%22%3A+44.8160262%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "15d1990f97191c4a455e9d9128a956951e54c28e28b532fcff521dd70007604a"
     },
     {
       "parcel_objectid": "44014",
       "county_pin": "104200101140",
       "address": "1452 Kings Wood Lane, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "f631464e674bf968a07e1c965c94f97066b9de273957d5463464d2815313bd71"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1702177%2C+%22y%22%3A+44.815789%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "06c9a8501da0cdb82a2d245ab77ae9843945ca57b6b8053bac924c4ee4c591e7"
     },
     {
       "parcel_objectid": "44015",
       "county_pin": "104200101150",
       "address": "1456 Kings Wood Lane, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "2cfa8b16b8f45117ba7617fc67c40a174aa8cbedb33bd2b726b4cb605c1868ad"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1706771%2C+%22y%22%3A+44.815627%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "a054dd8b13aaa30eb11bf8aabaed0988df664213d29b4a965939e7fca118abaa"
     },
     {
       "parcel_objectid": "44016",
       "county_pin": "104200101160",
       "address": "1460 Kings Wood Lane, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "2b885005c6a358bc7e32059a9b60b8585a84dd6ddbf02606ca7c6b626fdc9064"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.171204%2C+%22y%22%3A+44.8156842%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "985616e31c273bab29e8f7c1ca60a372b0aadfd56c3a08745ee335818be7bb2e"
     },
     {
       "parcel_objectid": "44017",
       "county_pin": "104200101170",
       "address": "1463 Kings Wood Lane, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "79bb2d1433b0c2bf8d67282d04f3c58cda341f47e3e437d5fa53181ac2ee4c88"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1712163%2C+%22y%22%3A+44.8161118%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "24cd07dcc2ba536b5a51bc75309592699aea9f8b61468efda1db2abfc0dbc2cc"
     },
     {
       "parcel_objectid": "44018",
       "county_pin": "104200101180",
       "address": "1459 Kings Wood Lane, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "f1ba406e318e0782ec7c2f627ea8ba8be92ac497522513478277d76d1c1f1b95"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1709255%2C+%22y%22%3A+44.8163514%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "1331ddc340dd8e347d54a4f7d1d422204b14f926319aa0781076f28b2a4dd38f"
     },
     {
       "parcel_objectid": "44019",
       "county_pin": "104200101190",
       "address": "1455 Kings Wood Lane, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "24815487e7c0ea1cd7fbba5357acd1136b15b3fe7acc2b60282d9378ec1e90f3"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.170576%2C+%22y%22%3A+44.8165304%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "1df30fd486fb2ac56c594e4cb0120551aee49836ae6439df0cf68624726d7d1e"
     },
     {
       "parcel_objectid": "44020",
       "county_pin": "104200101200",
       "address": "1451 Kings Wood Lane, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "1a758f0daa13defcd90cf8eb8244c0f74c04c206b4ae34925ba90d3431655dab"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1701807%2C+%22y%22%3A+44.8165914%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "02bb37c4d2684cb31098d47fed87cca2d9a6a874ac16a2d55ad4c9fe867d63d7"
     },
     {
       "parcel_objectid": "44021",
       "county_pin": "104200101210",
       "address": "1447 Kings Wood Lane, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "c56bc9cda39a3e7b1c9701b660b0980c41f0747e6e61127f1b1b808cfb47dd35"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1697089%2C+%22y%22%3A+44.8166148%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "01486858d86f82655477271e54a58f8a417d05e40c9ad0736fd406712ac0827d"
     },
     {
       "parcel_objectid": "44022",
       "county_pin": "104200101220",
       "address": "1454 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "f036ce3880d923f28d9df7b675f84fa216b5b6eb90ca636ab2b3e51a43555c16"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1698463%2C+%22y%22%3A+44.8170044%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "a50376dac3d27a458df61d167626d1392df713940f53507dc25cf421fc8228b5"
     },
     {
       "parcel_objectid": "44023",
       "county_pin": "104200101230",
       "address": "1462 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "6ab2a73b3e7c43e9e714308496225fcf4eef50a6b0318da50a597a3a524fcfad"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.170031%2C+%22y%22%3A+44.8171461%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "ebd1020e65ecb14505904a8058767a6e41813f6f86c03c801a1d0678e2bd8695"
     },
     {
       "parcel_objectid": "44024",
       "county_pin": "104200101240",
       "address": "1470 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "b17696bc958dd65b06dcfa3fd78e6235c486a6dd44a413ac51937550ac030122"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1704884%2C+%22y%22%3A+44.8170977%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "1ffc4bf420b38307a10197b3069a0210f0fce2bc7a2b17d243e8180c4f515973"
     },
     {
       "parcel_objectid": "44025",
       "county_pin": "104200101250",
       "address": "1474 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "1ef6f09e975ff9c1f22cdcd561d1ca9bd2b0108a06edfdc01d2c6caef068c467"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1708133%2C+%22y%22%3A+44.816978%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "ba6a97d86c167102603f71124d766db9bfb83d44d4e4068943c1bf92c495ec23"
     },
     {
       "parcel_objectid": "44026",
       "county_pin": "104200101260",
       "address": "1478 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "539d567236e27975a1a9817a9fd1b9e924262a7a909177259bf6c9c85e663cda"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1710963%2C+%22y%22%3A+44.8167865%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "547755fb34199a56692822a766c89dc90547aa41fa53c56967d87782dea9e46a"
     },
     {
       "parcel_objectid": "44027",
       "county_pin": "104200101270",
       "address": "1482 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "6ad0e098972003b8a7b3ef62d778d9d69c389d4c1711e3915753525df25a7d86"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.171378%2C+%22y%22%3A+44.816601%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "6ffe92b844ebc42a9d4d54c155fd1f68f42710cb3aac1115df8b25553b829bcf"
     },
     {
       "parcel_objectid": "44028",
       "county_pin": "104200101280",
       "address": "1486 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "0c509758ac5f4a4b75a9708c33edfdf0669d29420a2905e764bb8152cf7dc188"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1716132%2C+%22y%22%3A+44.8163829%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "b43e1a85e99d82f8e37da6f6c5f289fccf9561442db5ca1fff013f8c3f3523b9"
     },
     {
       "parcel_objectid": "44029",
       "county_pin": "104200101290",
       "address": "1490 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "7024eaa0572d88248c894578c8ed83c59616b2faf9cd064ec2fbf97bf55082b0"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1717565%2C+%22y%22%3A+44.8161309%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "f4aed139552d15fb1b1c7c71a22350f289596f6552a1fcd1068f9c52595b81d8"
     },
     {
       "parcel_objectid": "44030",
       "county_pin": "104200101300",
       "address": "1494 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "4b9e441a8b3bfe53f54b5c655d5919d6121af31caa9e2a1f0046161e3ad5ceff"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1718097%2C+%22y%22%3A+44.8158715%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "60ec371cd7d58737b53454537488083280d4ea06605d2e844cac142fa7e53256"
     },
     {
       "parcel_objectid": "44031",
       "county_pin": "104200101310",
       "address": "1498 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "08116991a5f563f2ff1460540e23dbd86d3bfa1e2226c9350e888dce167608ee"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1718391%2C+%22y%22%3A+44.8155831%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "172db9c8687d680e8928a3fa06ea1eed5fb7be64bba9aa625722d1cb1e68ab74"
     },
     {
       "parcel_objectid": "44032",
       "county_pin": "104200102010",
       "address": "1401 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "9b7e658980f7409e1263d7c459e49cc66b7ab5dcdb1346ae5b078e5e2d030feb"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1681839%2C+%22y%22%3A+44.8173946%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "fb41cb60419003f9b2d86d72980ce27424a84ddd4f2f5f9c3844c56eb141dd1c"
     },
     {
       "parcel_objectid": "44033",
       "county_pin": "104200102020",
       "address": "1405 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "4898fd1b0127dc02d77fb68fb303a58ea24784289aefbad8d4833256a92433e4"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1683695%2C+%22y%22%3A+44.8173048%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "53e36a0d7ff64590edcf3304faa2967c79cc91f6e321208b588ce5740923e902"
     },
     {
       "parcel_objectid": "44034",
       "county_pin": "104200102030",
       "address": "1409 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "654dfe7cd80d885bb8b1dfe0d7c3845566321ab8a0a4c7ec6ae49e4f0dd063dd"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1684128%2C+%22y%22%3A+44.816948%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "aeab6450b8a3b53b85b8856d3bc0cabee522978d961892f2660b3144b6e550c7"
     },
     {
       "parcel_objectid": "44035",
       "county_pin": "104200102040",
       "address": "1413 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "4285415e82547d9a3d2d73b8ea062f92f52363c48a52b500170f0b4d97741c4b"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1683896%2C+%22y%22%3A+44.8166942%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "b7168a56c19fd6f567bccf12ee6e9f9d502016a7c41f05b3cd1c6f43852eb7ad"
     },
     {
       "parcel_objectid": "44036",
       "county_pin": "104200102050",
       "address": "1421 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "f1b255d5acd6d6446c254379ff0265fa35b0a0adf0df16fd73da4b48fff243f6"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1683833%2C+%22y%22%3A+44.8163088%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "5f1ad1d35d40caed08d77d8474cb931fbfd685cf573cad06ab45cce9a37643ef"
     },
     {
       "parcel_objectid": "44037",
       "county_pin": "104200102060",
       "address": "1433 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "d33823c6ba0fd694697c2b1cd24b747d92cac9ac72930bc898a07f1531de397f"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.169008%2C+%22y%22%3A+44.816146%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "1cf6c6da4799a287c33869458e0d78c64ba698f821c0120af379c79ab4a249ef"
     },
     {
       "parcel_objectid": "44038",
       "county_pin": "104200102070",
       "address": "1445 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "641166357504d2c48074ad9e6997de7b440ac69989499e8efb0e3b56a4a88ebc"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1690065%2C+%22y%22%3A+44.8164672%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "9948f3a6bedefabeecd52fb24186d448a93fa33c34ffba96c7dff83f62256434"
     },
     {
       "parcel_objectid": "44039",
       "county_pin": "104200102080",
       "address": "1449 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "867068932a6318956345d34662a26a8eb3887be36476fcb482423dc465b67a15"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1690062%2C+%22y%22%3A+44.816765%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "9ad7d8ca4e66e9ef4cd3440780888214f075ef8c67a111d4c862775d95c6aa20"
     },
     {
       "parcel_objectid": "44040",
       "county_pin": "104200102090",
       "address": "1453 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "dfae8fab660848620a121cd3491bbbd24a3dcd1839a8b8df5138691ad0addd0d"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.169054%2C+%22y%22%3A+44.8171184%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "78a0a0655d7b9d3262a3a6807ff2719ae604482055b1eb38cf2a9a99d882cdf9"
     },
     {
       "parcel_objectid": "44041",
       "county_pin": "104200102100",
       "address": "1457 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "5cdbfdc45ab3afebb89bb748f95e9c39af85780f7394bcde35198eac8a666717"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1691517%2C+%22y%22%3A+44.8175132%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "f1e145df14edc76b0cf4d2a2882c64dbcc1c0c5c8d5a562fa2008c4b4ccc36e2"
     },
     {
       "parcel_objectid": "44042",
       "county_pin": "104200102110",
       "address": "1461 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "c7873dd1a973f85fd9ac6b244536395a42f3e331e36508ad3bb3a082335b4480"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1693176%2C+%22y%22%3A+44.8177564%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "ef95d77ab3cc60adabd75f70ec5b754068bf43335922c756a49707d0a76a5d0c"
     },
     {
       "parcel_objectid": "44043",
       "county_pin": "104200102120",
       "address": "1465 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "8850738cd302616b0237aebd5c3ce746862544cc621194c3a276dc9107214701"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1697811%2C+%22y%22%3A+44.8180307%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "88505d0e1a986412f5ce3bbfd313524dad31cf65584b1a103672df6ab805fd5c"
     },
     {
       "parcel_objectid": "44044",
       "county_pin": "104200102130",
       "address": "1469 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "25fd3a7454aed9f91c51a0cb5880d18ad879a275f719800d4c7b3c72fdc8c2cf"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1705596%2C+%22y%22%3A+44.8180437%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "34b942e126ceff39809cacbcb3a823f809c377bf0601c54eb653cbee8192698c"
     },
     {
       "parcel_objectid": "44045",
       "county_pin": "104200102140",
       "address": "1473 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "1d742e2c6f94ebc31fb84e160b49021594379bede0bd9b69e3e17c826e945da4"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1709497%2C+%22y%22%3A+44.8177937%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "21185c234bb19ff26e8bc3d7bde83a7bbb0e8ae75ed8efc2ed7e30aa841dce2f"
     },
     {
       "parcel_objectid": "44046",
       "county_pin": "104200102150",
       "address": "3849 Kings Wood Court, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "9f427309051c362485eb75510aec9adc2ba14c71b112159d37fa7412ba88120f"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1712013%2C+%22y%22%3A+44.8174969%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "3f41d5bc635bd6c6093324d90f29777c9d7c15815a3e980609ae81267faddef4"
     },
     {
       "parcel_objectid": "44047",
       "county_pin": "104200102160",
       "address": "3853 Kings Wood Court, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "f5f5a6257f19da490567bf3b8ea535ed99c264c6b78229f5d5130fa0857cd486"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1715127%2C+%22y%22%3A+44.8178237%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "4551f5851a68728a5b0a4f362e102a093b6bbfa0e8c8cb4785fb1f7c085d7ede"
     },
     {
       "parcel_objectid": "44048",
       "county_pin": "104200102170",
       "address": "3857 Kings Wood Court, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "566edef4e0774f8d00cd8ab7ef8841df2a5e76284c21ac05dc8b150141536b33"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1721086%2C+%22y%22%3A+44.817814%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "48b1b57e6e7fc696d511fccc9eb07c11021ef97e6275a429441bb62fd8df29e0"
     },
     {
       "parcel_objectid": "44049",
       "county_pin": "104200102180",
       "address": "3854 Kings Wood Court, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "bc49c027110f1c7ba895f799f3e204b8fd3ebea80022379c8fea5c120598e57e"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1722659%2C+%22y%22%3A+44.8173658%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "aecf4d67c4efedc11bb98e425e65538f96526d16ffd5c0597ebaa6968785bc71"
     },
     {
       "parcel_objectid": "44050",
       "county_pin": "104200102190",
       "address": "1481 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "515beb9ecee3125fa9b7fe439b1724917cebd2c8a84aa4ca7a7cee10849f9f29"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1716996%2C+%22y%22%3A+44.817088%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "85c2add1e6b0b3e8828e1feb46296e090228eb49dd8cc4e288f2211716b135d5"
     },
     {
       "parcel_objectid": "44051",
       "county_pin": "104200102200",
       "address": "1485 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "3671ba6af990f8e65bf415e67b2c30c38398f883d7dbe89d40871956fa4d5ec3"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1720662%2C+%22y%22%3A+44.8169293%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "050b52a0f9ee946de24076616eba90acf64a10d7f2072b321e32d0fafff2710e"
     },
     {
       "parcel_objectid": "44052",
       "county_pin": "104200102210",
       "address": "1489 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "0fa5306c7f352646b2ccbf0442f30cd0eea2cfa09f5e3e94ac444fa2154ec1b0"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1722448%2C+%22y%22%3A+44.8167427%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "2720b9b8488fdcba27b8cb86ba73d5345eb418dcab8c3c53334499778254de8f"
     },
     {
       "parcel_objectid": "44053",
       "county_pin": "104200102220",
       "address": "1493 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "48404e6a8c8fc8386a6f3e61c20fb8865c92797ceb7a21ef68dd3f2cace28826"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1724016%2C+%22y%22%3A+44.8164522%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "2d8a3198e966ce8ce776bfb2ae3d58e237c9a10103a8dfde58c9fc3fc3da5f87"
     },
     {
       "parcel_objectid": "44054",
       "county_pin": "104200102230",
       "address": "1497 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "dabdd5853c30cbdd9bb1fd154200948c5976c2cc5faf414319fa63c0455d6a34"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1725314%2C+%22y%22%3A+44.8161669%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "92e51e04970f16e697af04a198a0e873d6137105074c1b2887312be97bfe8108"
     },
     {
       "parcel_objectid": "44055",
       "county_pin": "104200102240",
       "address": "1501 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "d38feaf7a460bd49e0b10dfcd74f2f7cc4e50d91c1e6204432165948d4845e32"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1726353%2C+%22y%22%3A+44.8158813%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "c2002ebf65644c63615a34ffbf945628bf63b73730ada6481139d62ba59e9b82"
     },
     {
       "parcel_objectid": "44056",
       "county_pin": "104200102250",
       "address": "1505 Kings Wood Road, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "6642f558dcc8bc69f46c51d3314c6320a816598332714c986d3615fe6c1acbd7"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1727355%2C+%22y%22%3A+44.8155835%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 2ND ADDITION"
+      ],
+      "sha256": "74e97d4fe203fe65514a96ba58c3410bc1bba8986d175625bad948eeb151417d"
     },
     {
       "parcel_objectid": "44057",
       "county_pin": "104200201010",
       "address": "1459 Kings Crest, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "70164d5289258765f2f929d72c9348a3cddbc80cefffe80827c9cc7bdf521366"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1725298%2C+%22y%22%3A+44.8152474%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 4TH ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 4TH ADDITION"
+      ],
+      "sha256": "d3e1debd9a46721385b177c3cc5f2a9ecf3a90d78453d9cff00b430303566bf5"
     },
     {
       "parcel_objectid": "44058",
       "county_pin": "104200201020",
       "address": "1463 Kings Crest, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "2e8b0cec7e687f358a92378790c78c08fa9f1bcbd7c21eb3f0189b99ba0b71bc"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1729755%2C+%22y%22%3A+44.8152244%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 4TH ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 4TH ADDITION"
+      ],
+      "sha256": "9c8adb150b3813c62622a5511a821478c7452ad0dc9ed1476aea856f92948ff3"
     },
     {
       "parcel_objectid": "44059",
       "county_pin": "104200201030",
       "address": "1467 Kings Crest, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "622736c02a61cf98a0b55c046a05198aaafaad92e813848fbf2f03ba974016dc"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.1734738%2C+%22y%22%3A+44.8151277%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 4TH ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 4TH ADDITION"
+      ],
+      "sha256": "fc9d68dc403c8f7eda3c8d1a59a7398a37b50478299976cd4c7be6c3e8fc82ce"
     },
     {
       "parcel_objectid": "44060",
       "county_pin": "104200201040",
       "address": "1471 Kings Crest, Eagan, MN",
-      "query_timestamp_utc": "2026-11-30T21:32:03.499892+00:00",
+      "query_timestamp_utc": "2026-12-02T05:56:15.921199+00:00",
       "verification_type": "PARCEL_CENTER_INTERSECTS_CITY_SUBDIVISION",
-      "status": "DEFERRED_SOURCE_CIRCUIT_OPEN",
-      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query",
-      "error": "Official GIS endpoint unavailable or query budget elapsed; location was not checked",
-      "sha256": "cf941c7757f8d43ac0a9dc70ca254423e87ba1cfbf2d327d7cd5d6ad1774799e"
+      "status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "source_url": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/9/query?f=json&geometry=%7B%22x%22%3A+-93.174101%2C+%22y%22%3A+44.8146873%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=OBJECTID%2CPLATNAME%2CPLATID&returnGeometry=false",
+      "matched_plats": [
+        "KINGS WOOD 4TH ADDITION"
+      ],
+      "all_polygon_matches": [
+        "KINGS WOOD 4TH ADDITION"
+      ],
+      "sha256": "bbd0667237ba2979729322d85bbb0e83132bd4dcd2b5b8c23bcc8eff7a884d6d"
     }
   ],
   "disclaimer": "Confirmed here means GIS parcel-center point intersected the city plat polygon, not a survey or roof-condition finding."
