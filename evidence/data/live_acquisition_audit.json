@@ -1,23 +1,23 @@
 {
-  "run_at_utc": "2026-12-06T17:18:17.479480+00:00",
+  "run_at_utc": "2026-12-07T22:00:08.531134+00:00",
   "checks": [
     {
-      "timestamp_utc": "2026-12-06T17:18:17.479480+00:00",
+      "timestamp_utc": "2026-12-07T22:00:08.531134+00:00",
       "stage": "valuation",
       "state": "SOURCE_RETURNED",
       "source": "https://gis.cityofeagan.com/arcgis/rest/services/EA_PropertyInformation/MapServer/19/query",
       "detail": "",
       "count": 56,
-      "digest_sha256": "76d127f99ac25f4348818ab348917e6170b3f8b517f956893ecece65eaa59896"
+      "digest_sha256": "31b7844ae7b078984f8e555f2ec7d7362e9589c548954a59594745403c02b023"
     },
     {
-      "timestamp_utc": "2026-12-06T17:18:17.479480+00:00",
+      "timestamp_utc": "2026-12-07T22:00:08.531134+00:00",
       "stage": "noaa_active_alerts",
       "state": "SOURCE_RETURNED",
       "source": "https://api.weather.gov/alerts/active?point=44.819,-93.167",
       "detail": "",
       "count": 0,
-      "digest_sha256": "e3fce35fd86fee280d2dbefec2d63a2bd16dcf325f7a3a2d84599203059927b3"
+      "digest_sha256": "79773331995f6f322b2f9ea82aaf7d6f5f430cb57e024827b445727a93916491"
     }
   ],
   "no_assumed_success": true
