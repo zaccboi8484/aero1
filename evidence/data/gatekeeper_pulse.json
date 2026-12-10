@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-09T12:00:29.510309+00:00",
+  "generated_at_utc": "2026-12-10T03:41:39.563438+00:00",
   "engine": "GateKeeper Source Pulse v1",
   "source_count": 10,
   "current_sources": 7,
-  "healthy_sources": 7,
+  "healthy_sources": 6,
   "sources": [
     {
       "source": "parcels",
       "file": "collection_manifest.json",
       "status": "CURRENT",
-      "age_hours": 15.38,
+      "age_hours": 4.15,
       "max_age_hours": 36,
       "evidence_count": 60,
       "errors": [],
@@ -19,7 +19,7 @@
       "source": "gis_geometry",
       "file": "subdivision_geometry_checks.json",
       "status": "CURRENT",
-      "age_hours": 15.37,
+      "age_hours": 4.15,
       "max_age_hours": 72,
       "evidence_count": 60,
       "errors": [],
@@ -29,17 +29,17 @@
       "source": "mn_addresses",
       "file": "mn_address_validation.json",
       "status": "CURRENT",
-      "age_hours": 16.51,
+      "age_hours": 5.29,
       "max_age_hours": 72,
-      "evidence_count": 56,
+      "evidence_count": 0,
       "errors": [],
-      "operationally_healthy": true
+      "operationally_healthy": false
     },
     {
       "source": "mngeo_aerial",
       "file": "mngeo_aerial_evidence.json",
       "status": "CURRENT",
-      "age_hours": 16.51,
+      "age_hours": 5.28,
       "max_age_hours": 72,
       "evidence_count": 60,
       "errors": [],
@@ -49,7 +49,7 @@
       "source": "property_values",
       "file": "live_property_enrichment.json",
       "status": "CURRENT",
-      "age_hours": 15.37,
+      "age_hours": 4.14,
       "max_age_hours": 36,
       "evidence_count": 56,
       "errors": [],
@@ -59,7 +59,7 @@
       "source": "regional_permits",
       "file": "regional_residential_permit_matches.json",
       "status": "SOURCE_ISSUE",
-      "age_hours": 15.37,
+      "age_hours": 4.14,
       "max_age_hours": 72,
       "evidence_count": 0,
       "errors": [
@@ -71,7 +71,7 @@
       "source": "municipal_exports",
       "file": "municipal_permit_export_audit.json",
       "status": "STALE",
-      "age_hours": 1272.87,
+      "age_hours": 1288.56,
       "max_age_hours": 168,
       "evidence_count": 25,
       "errors": [],
@@ -95,7 +95,7 @@
       "source": "categories",
       "file": "property_category_intelligence.json",
       "status": "CURRENT",
-      "age_hours": 15.36,
+      "age_hours": 4.13,
       "max_age_hours": 72,
       "evidence_count": 60,
       "errors": [],
@@ -105,15 +105,29 @@
       "source": "integrity",
       "file": "pipeline_integrity.json",
       "status": "CURRENT",
-      "age_hours": 15.36,
+      "age_hours": 4.13,
       "max_age_hours": 36,
       "evidence_count": 60,
       "errors": [],
       "operationally_healthy": true
     }
   ],
-  "upgrade_count": 3,
+  "upgrade_count": 4,
   "upgrades_for_human_review": [
+    {
+      "decision_id": "UPG-9b4accae8ec9",
+      "source": "mn_addresses",
+      "priority": "MEDIUM",
+      "proposed_action": "Investigate GIS address service; USPS requires separate OAuth credentials",
+      "reason": "CURRENT; current source-backed count=0",
+      "status": "NEEDS_HUMAN_REVIEW",
+      "approved": false,
+      "requires": [
+        "source rights",
+        "automated tests",
+        "human sign-off"
+      ]
+    },
     {
       "decision_id": "UPG-92b7280e724c",
       "source": "regional_permits",
