@@ -1,20 +1,6 @@
 {
-  "updated_at_utc": "2026-12-10T23:34:49.982298+00:00",
+  "updated_at_utc": "2026-12-11T15:50:22.542857+00:00",
   "decisions": [
-    {
-      "decision_id": "UPG-9b4accae8ec9",
-      "source": "mn_addresses",
-      "priority": "MEDIUM",
-      "proposed_action": "Investigate GIS address service; USPS requires separate OAuth credentials",
-      "reason": "CURRENT; current source-backed count=0",
-      "status": "NEEDS_HUMAN_REVIEW",
-      "approved": false,
-      "requires": [
-        "source rights",
-        "automated tests",
-        "human sign-off"
-      ]
-    },
     {
       "decision_id": "UPG-92b7280e724c",
       "source": "regional_permits",
