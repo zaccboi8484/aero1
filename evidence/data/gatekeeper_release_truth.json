@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T23:33:38.859578+00:00",
+  "generated_at_utc": "2026-12-11T01:43:22.501275+00:00",
   "product": "AeroLeadAI",
   "assistant": "Embedded GateKeeper",
   "release_certified": false,
@@ -39,8 +39,8 @@
     {
       "id": "03_ADDRESS",
       "name": "Minnesota GIS address match",
-      "status": "BLOCKED",
-      "done": 0,
+      "status": "PARTIAL",
+      "done": 56,
       "target": 60,
       "evidence_file": "mn_address_validation.json",
       "blocking": "No source-matched address-point report; USPS OAuth is separate"
