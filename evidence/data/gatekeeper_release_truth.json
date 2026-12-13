@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T00:19:10.938911+00:00",
+  "generated_at_utc": "2026-12-13T23:57:12.202834+00:00",
   "product": "AeroLeadAI",
   "assistant": "Embedded GateKeeper",
   "release_certified": false,
@@ -30,8 +30,8 @@
     {
       "id": "02_PLAT",
       "name": "City subdivision point-in-polygon",
-      "status": "PARTIAL",
-      "done": 59,
+      "status": "VERIFIED",
+      "done": 60,
       "target": 60,
       "evidence_file": "subdivision_geometry_checks.json",
       "blocking": "Official city polygon intersection incomplete"
@@ -39,8 +39,8 @@
     {
       "id": "03_ADDRESS",
       "name": "Minnesota GIS address match",
-      "status": "PARTIAL",
-      "done": 56,
+      "status": "BLOCKED",
+      "done": 0,
       "target": 60,
       "evidence_file": "mn_address_validation.json",
       "blocking": "No source-matched address-point report; USPS OAuth is separate"
@@ -111,14 +111,6 @@
   ],
   "stale_warnings": [],
   "decisions_for_human": [
-    {
-      "gate": "02_PLAT",
-      "status": "NEEDS_HUMAN_REVIEW",
-      "approved": false,
-      "priority": "MEDIUM",
-      "reason": "Official city polygon intersection incomplete",
-      "evidence": "subdivision_geometry_checks.json"
-    },
     {
       "gate": "03_ADDRESS",
       "status": "NEEDS_HUMAN_REVIEW",
