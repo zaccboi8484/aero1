@@ -1,5 +1,5 @@
 {
-  "collected_at_utc": "2026-12-21T18:00:06.066554+00:00",
+  "collected_at_utc": "2026-12-22T15:59:00.257999+00:00",
   "source_layer": "https://arcgis.metc.state.mn.us/data1/rest/services/parcels/Parcels_2025/FeatureServer/2/query",
   "filter": "UPPER(CTU_NAME) = 'EAGAN' AND (UPPER(ST_NAME) LIKE '%KINGS WOOD%' OR UPPER(PLAT_NAME) LIKE '%KINGS WOOD%')",
   "count": 60,
