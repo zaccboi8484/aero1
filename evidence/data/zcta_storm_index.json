@@ -1,18 +1,18 @@
 {
   "format": "GATEKEEPER_CENSUS_ZCTA_NOAA_POINTS_V1",
-  "generated_at_utc": "2026-12-23T11:30:30.176Z",
+  "generated_at_utc": "2026-12-23T16:01:24.150Z",
   "source_zcta_layer": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Current/MapServer/2/query?f=json&geometry=%7B%22xmin%22%3A-93.2113474%2C%22xmax%22%3A-93.1319553%2C%22ymin%22%3A44.788338599999996%2C%22ymax%22%3A44.848973300000004%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&outFields=ZCTA5&returnGeometry=true&resultRecordCount=250",
   "zcta_boundary_vintage": "2020 Census",
   "geographic_interpretation": "Census ZIP Code Tabulation Area (ZCTA) approximate USPS delivery ZIP, not proof of a postal ZIP for every address",
-  "noaa_run_at_utc": "2026-12-22T16:10:39.009Z",
-  "noaa_source_archive_count": 89,
-  "source_partial": true,
+  "noaa_run_at_utc": "2026-12-23T16:00:49.655Z",
+  "noaa_source_archive_count": 153,
+  "source_partial": false,
   "census_polygon_count": 4,
   "parcel_count": 593,
   "parcels_mapped": 593,
   "parcels_unmapped": 0,
-  "event_points_in_scope": 0,
-  "events_without_zip_point": 89,
+  "event_points_in_scope": 1,
+  "events_without_zip_point": 152,
   "zip_areas": [
     {
       "zcta": "55122",
@@ -32,7 +32,7 @@
     {
       "zcta": "55123",
       "geometry_sha256": "bea97e5b08e83ac39a7e57f265dd93225f44060f5b7c643368554ed5f8bc1a95",
-      "report_points": 0
+      "report_points": 1
     }
   ],
   "parcels": [
@@ -4188,7 +4188,31 @@
       "no_usps_delivery_verification": true
     }
   ],
-  "events_by_zip": [],
+  "events_by_zip": [
+    {
+      "zcta": "55123",
+      "report_count": 1,
+      "reports": [
+        {
+          "event_id": "1212558",
+          "date": "2024-08-29",
+          "local_time": "15:56:00",
+          "source_date_text": "29-AUG-24 15:56:00",
+          "event_type": "THUNDERSTORM WIND",
+          "zcta": "55123",
+          "hail_inches": null,
+          "wind_mph": 59.8,
+          "point_lat": 44.79,
+          "point_lon": -93.12,
+          "source_archive": "StormEvents_details-ftp_v1.0_d2024_c20261119.csv.gz",
+          "county": "DAKOTA",
+          "report_classification": "NWS_REPORTED_POINT_WITHIN_CENSUS_ZCTA",
+          "not_a_storm_footprint": true,
+          "not_confirmed_at_any_particular_roof": true
+        }
+      ]
+    }
+  ],
   "evidence_meaning": "An actual NOAA event point was recorded inside a Census ZCTA on its reported date. It does not establish that the entire ZIP or any specific roof was struck.",
   "not_a_property_storm_damage_certification": true,
   "no_storm_footprint_claim": true
