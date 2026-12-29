@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T19:16:12.364547+00:00",
+  "generated_at_utc": "2026-12-29T16:39:37.289433+00:00",
   "audit": [
     {
       "parcel_objectid": "44001",
@@ -1007,19 +1007,19 @@
     {
       "parcel_objectid": "44060",
       "identity": "OFFICIAL_GIS_SOURCE_CONFIRMED",
-      "subdivision": "OFFICIAL_GIS_POINT_IN_PLAT_CONFIRMED",
+      "subdivision": "OFFICIAL_PLAT_NAME_CORROBORATED",
       "valuation": "NOT_MATCHED",
       "evidence": "NOT_COMPLETE",
       "checks": {
         "parcel": "SOURCE_RECORDED",
-        "subdivision": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+        "subdivision": "PLAT_NAME_MATCH_PENDING_SPATIAL",
         "permit": "SOURCE_ACCESS_BLOCKED",
         "regional_permit": "REGIONAL_SOURCE_NOT_COMPLETE",
         "imagery": "FETCH_FAILED",
         "value": "NOT_RETRIEVED",
         "gatekeeper": "AWAITING_EVIDENCE"
       },
-      "sha256": "3214f914d3490ff25f119fb2b78aac0b2096e40a7341aaad6f3bdcc7f28c54cb"
+      "sha256": "bfb36baddd3352b0a958189412ecef7b2a06254f731473ca8da13c686a47eb74"
     }
   ]
 }
