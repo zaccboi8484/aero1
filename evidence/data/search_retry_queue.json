@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T16:33:36.168447+00:00",
+  "generated_at_utc": "2027-01-01T16:50:52.078030+00:00",
   "tasks": [
     {
       "parcel_objectid": "44001",
@@ -326,7 +326,7 @@
       "address": "1494 Kings Wood Road, Eagan, MN",
       "search_type": "subdivision",
       "priority": 1,
-      "previous_status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "previous_status": "SOURCE_ERROR",
       "next_action": "Review municipal plat polygon and parcel boundary; do not infer property condition",
       "attempted": false,
       "gatekeeper": "PENDING_OR_BLOCKED"
@@ -491,7 +491,7 @@
       "address": "1473 Kings Wood Road, Eagan, MN",
       "search_type": "subdivision",
       "priority": 1,
-      "previous_status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "previous_status": "SOURCE_ERROR",
       "next_action": "Review municipal plat polygon and parcel boundary; do not infer property condition",
       "attempted": false,
       "gatekeeper": "PENDING_OR_BLOCKED"
@@ -634,7 +634,7 @@
       "address": "1463 Kings Crest, Eagan, MN",
       "search_type": "subdivision",
       "priority": 1,
-      "previous_status": "OFFICIAL_CENTER_IN_KINGS_WOOD_PLAT",
+      "previous_status": "PLAT_NAME_MATCH_PENDING_SPATIAL",
       "next_action": "Review municipal plat polygon and parcel boundary; do not infer property condition",
       "attempted": false,
       "gatekeeper": "PENDING_OR_BLOCKED"
